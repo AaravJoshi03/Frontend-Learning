@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Registration Form</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="form-container">
+      <div class="form-card">
+        <div class="form-header">
+          <h1>Smart Registration</h1>
+          <p>Create your account securely</p>
+        </div>
+
+        <form id="registrationForm" class="form-body">
+          <!-- Name Field -->
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="John Doe"
+              required
+            />
+          </div>
+
+          <!-- Email Field -->
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="john@example.com"
+              required
+            />
+          </div>
+
+          <!-- Password Field -->
+          <div class="form-group">
+            <label for="password">Password</label>
+            <input
+              type="password"
+              id="password"
+              name="password"
+              placeholder="Enter a strong password"
+              required
+            />
+          </div>
+
+          <!-- Phone Number Field -->
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input
+              type="tel"
+              id="phone"
+              name="phone"
+              placeholder="+91 94567XXXXX"
+              required
+            />
+          </div>
+
+          <!-- Live Stats Area -->
+          <div class="live-stats">
+            <div class="stat-item">
+              <span class="stat-label">Characters typed:</span>
+              <span class="stat-value" id="charCount">0</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-label">Last key pressed:</span>
+              <span class="stat-value" id="lastKey">-</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-label">Validation:</span>
+              <span class="stat-value" id="validationStatus">Pending</span>
+            </div>
+          </div>
+
+          <!-- Message Area -->
+          <div class="message-area" id="messageArea"></div>
+
+          <!-- Submit Button -->
+          <button type="submit" class="submit-btn">Submit Registration</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

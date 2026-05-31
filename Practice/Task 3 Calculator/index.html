@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator">
+        <h1 class="title">Simple Calculator</h1>
+        <div class="container">
+            <div class="expressionSection">
+                <input type="text" id="expression" placeholder="Enter expression" autocomplete="off" style="text-align: center;">
+            </div>
+
+            <div class="buttonSection">
+                <button id="add">+</button>
+                <button id="subtract">-</button>
+                <button id="multiply">*</button>
+                <button id="divide">/</button>
+                <button id="modulo">%</button>
+                <button id="equals">=</button>
+                <button id="clear">C</button>
+            </div>
+
+            <div class="resultSection">
+                <span class="result-label">Result:</span>
+                <input type="text" id="result" placeholder="0" readonly style="text-align: center;">
+            </div>
+        </div>
+    </div>
+</body>
+
+<script src="script.js"></script>
+</html>

@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz Master</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="quiz-wrapper">
+      <!-- Login Section -->
+      <div id="login-section" class="quiz-container login-container">
+        <h1 class="quiz-title">Quiz Master</h1>
+        <div class="login-content">
+          <div class="login-form">
+            <label for="username-input">Enter Your Name:</label>
+            <input
+              type="text"
+              id="username-input"
+              class="username-input"
+              placeholder="Your name..."
+            />
+            <button id="start-btn" class="start-btn">Start Quiz</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quiz Section -->
+      <div id="quiz-section" class="quiz-container hidden">
+        <div class="quiz-header">
+          <h1 class="quiz-title">Quiz Master</h1>
+          <span id="timer" class="timer-display">15s</span>
+        </div>
+        <div class="divider"></div>
+
+        <div class="quiz-info">
+          <div class="progress-info">
+            <span id="question-counter">Question 1 of 5</span>
+          </div>
+          <div class="score-info">
+            <span id="score">Score: 0</span>
+          </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="question-section">
+          <p id="question-text">Loading question...</p>
+        </div>
+
+        <div class="options-section">
+          <div class="options" id="options-container">
+            <!-- Options will be dynamically generated -->
+          </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="controls">
+          <button id="next-btn" class="next-btn">Next</button>
+        </div>
+      </div>
+
+      <!-- Completion Section -->
+      <div id="completion-section" class="quiz-container hidden">
+        <div id="quiz-complete" class="quiz-complete">
+          <h2>Quiz Complete!</h2>
+          <p id="final-score">Final Score: 0/5</p>
+          <div class="completion-controls">
+            <button id="restart-btn" class="restart-btn">Restart Quiz</button>
+            <button id="view-history-btn" class="history-btn">
+              View History
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- History Section -->
+      <div id="history-section" class="quiz-container hidden">
+        <div class="history-content">
+          <h1 class="quiz-title">Score History</h1>
+          <div class="divider"></div>
+          <div id="history-list" class="history-list">
+            <!-- History records will be dynamically generated -->
+          </div>
+          <div class="divider"></div>
+          <div class="controls">
+            <button id="back-to-login-btn" class="back-btn">
+              Back to Login
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
